@@ -6,4 +6,10 @@ function getComputerChoice(){
     const computer = Math.floor(Math.random() * 3);
     return choices[computer]
 }
+// console.log(getComputerChoice())
 
+function getHumanChoice(){
+    const getChoice = prompt("Enter Choice: ")
+    return getChoice
+}
+// console.log(getHumanChoice())
